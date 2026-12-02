@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-st.set_page_config(page_title="Nassau Candy Profitability",layout="wide")
+st.set_page_config(page_title="Nassau Candy Distributor Analytics",layout="wide")
 st.title("Nassau Candy – Product Profitability Dashboard")
 file=st.file_uploader("Upload Nassau Candy CSV",type=["csv"])
 if file is None:
